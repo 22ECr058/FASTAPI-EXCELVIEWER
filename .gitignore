@@ -19,6 +19,7 @@ backend/__pycache__/
 excel-viewer/node_modules/
 excel-viewer/dist/
 excel-viewer/.angular/
+excel-viewer/src/environments/
 
 # =========================
 # Node
@@ -40,4 +41,4 @@ node_modules/
 # Misc
 # =========================
 *.tsbuildinfo
-angular-compiler.db
+angular-compiler.d
