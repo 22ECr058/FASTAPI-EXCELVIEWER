@@ -1,0 +1,152 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.viewer-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  background: #1e1e1e;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* ── Top bar ── */
+.viewer-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #2a2a2a;
+  border-bottom: 1px solid #3a3a3a;
+  min-height: 48px;
+  flex-shrink: 0;
+}
+
+.file-name {
+  flex: 1;
+  font-weight: 600;
+  font-size: 14px;
+  color: #f1f5f9;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+}
+
+.btn-back {
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  background: #3a3a3a;
+  color: #f1f5f9;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+
+.btn-back:hover { background: #4a4a4a; }
+
+.btn-download {
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+
+.btn-download:hover { background: #1d4ed8; }
+
+/* ── Body ── */
+.viewer-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
+.univer-container {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  background: #ffffff;
+}
+
+.univer-container.hidden { display: none; }
+
+.loading-state,
+.empty-state {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.mount-error {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  color: #b91c1c;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* ── Hide Univer + and dropdown buttons ── */
+:host ::ng-deep [data-u-comp="sheet-bar-append-button"] {
+  display: none !important;
+}
+
+:host ::ng-deep [data-slot="dropdown-menu-trigger"] {
+  display: none !important;
+}
+
+/* ── Hide gridlines toggle button ── */
+:host ::ng-deep [data-u-command="sheet.command.toggle-gridlines"] {
+  display: none !important;
+}
+
+/* ── Hide zoom controls in footer ── */
+:host ::ng-deep [class*="univer-sheet-bar-zoom"] {
+  display: none !important;
+}
+
+/* Hide sheet tab context menu and all dialogs */
+.univer-sheets-tab-bar-context-menu,
+.univer-context-menu {
+  display: none !important;
+}
+
+.univer-menu,
+.univer-context-menu,
+[class*="contextMenu"],
+[class*="context-menu"],
+[class*="SheetTab"][class*="menu"],
+.univer-dialog-mask,
+.univer-dialog {
+  display: none !important;
+}
+
+[data-radix-popper-content-wrapper],
+[role="dialog"],
+[role="alertdialog"],
+[role="menu"] {
+  display: none !important;
+}

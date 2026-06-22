@@ -1,0 +1,27 @@
+<div class="viewer-wrapper">
+  <div class="viewer-toolbar">
+    <button class="btn-back" (click)="onBack()" title="Back">← Back</button>
+    <span class="file-name" [title]="fileName">{{ fileName }}</span>
+    <button class="btn-download" (click)="onDownload()" title="Download">
+      ⬇ Download
+    </button>
+  </div>
+
+  <div class="viewer-body">
+    <div
+      #univerContainer
+      class="univer-container"
+      [class.hidden]="isLoading || !fileUrl">
+    </div>
+
+    @if (isLoading) {
+      <div class="loading-state">Loading sheet...</div>
+    }
+    @if (mountError) {
+      <div class="mount-error">{{ mountError }}</div>
+    }
+    @if (!isLoading && !fileUrl && !mountError) {
+      <div class="empty-state">Select an Excel file to view its contents.</div>
+    }
+  </div>
+</div>

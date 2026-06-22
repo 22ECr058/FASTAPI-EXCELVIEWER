@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@univerjs/core": "^0.24.0",
+    "@univerjs/design": "^0.24.0",
+    "@univerjs/docs": "^0.24.0",
+    "@univerjs/docs-ui": "^0.24.0",
+    "@univerjs/engine-formula": "^0.24.0",
+    "@univerjs/engine-render": "^0.24.0",
+    "@univerjs/sheets": "^0.24.0",
+    "@univerjs/sheets-formula": "^0.24.0",
+    "@univerjs/sheets-numfmt": "^0.24.0",
+    "@univerjs/sheets-ui": "^0.24.0",
+    "@univerjs/ui": "^0.24.0",
+    "exceljs": "^4.4.0"
+  }
+}

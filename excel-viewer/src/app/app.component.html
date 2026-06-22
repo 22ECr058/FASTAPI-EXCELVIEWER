@@ -1,0 +1,12 @@
+@if (!hasFile()) {
+  <app-upload />
+}
+
+@if (hasFile()) {
+  <app-viewer
+    [fileUrl]="fileManager.fileUrl()"
+    [fileName]="fileManager.fileName()"
+    (back)="onBack()"
+    (download)="onDownload()"
+  />
+}

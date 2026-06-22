@@ -1,0 +1,15 @@
+.tabs {
+  display: flex;
+  gap: 4px;
+  padding: 4px 8px;
+  background: #f1f5f9;
+  border-top: 1px solid #e2e8f0;
+}
+
+.tab {
+  padding: 4px 12px;
+  font-size: 12px;
+  border-radius: 4px;
+  background: #e2e8f0;
+  color: #334155;
+}
